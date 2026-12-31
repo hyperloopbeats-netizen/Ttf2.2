@@ -1,0 +1,6 @@
+{
+  "name": "Iron Waist: Sector 04",
+  "description": "3D bipedal mech combat game featuring independent leg and torso aiming, sculpted multi-zone canyon terrain, A* enemy pathway AI, pooled particle VFX, and a recursive fractal damage system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
